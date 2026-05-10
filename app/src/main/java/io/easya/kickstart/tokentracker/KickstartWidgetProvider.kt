@@ -1,4 +1,4 @@
-package io.easya.kickstart
+package io.easya.kickstart.tokentracker
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager

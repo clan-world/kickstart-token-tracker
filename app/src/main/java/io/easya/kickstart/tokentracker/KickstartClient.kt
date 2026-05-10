@@ -1,4 +1,4 @@
-package io.easya.kickstart
+package io.easya.kickstart.tokentracker
 
 import org.json.JSONArray
 import org.json.JSONObject

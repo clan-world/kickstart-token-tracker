@@ -4,6 +4,6 @@
   android:targetCellWidth="2"
   android:targetCellHeight="1"
   android:resizeMode="horizontal|vertical"
-  android:configure="io.easya.kickstart.WidgetConfigActivity"
+  android:configure="io.easya.kickstart.tokentracker.WidgetConfigActivity"
   android:updatePeriodMillis="1800000"
   android:initialLayout="@layout/gold_widget" />

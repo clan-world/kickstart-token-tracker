@@ -1,4 +1,4 @@
-package io.easya.kickstart
+package io.easya.kickstart.tokentracker
 
 import android.app.Activity
 import android.content.ComponentName
@@ -303,7 +303,7 @@ class MainActivity : Activity() {
   }
 
   companion object {
-    const val EXTRA_URL = "io.easya.kickstart.EXTRA_URL"
+    const val EXTRA_URL = "io.easya.kickstart.tokentracker.EXTRA_URL"
 
     /**
      * Hosts allowed for incoming intent URLs in addition to the configured

@@ -1,4 +1,4 @@
-package io.easya.kickstart
+package io.easya.kickstart.tokentracker
 
 data class SparkPoint(
   val price: Double,
